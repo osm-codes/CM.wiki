@@ -2,7 +2,7 @@
 
 ## Grade versão 1
 
-Conforme  `osmCode_definition` do arquivo [`conf.yaml`](https://github.com/osm-codes/CM/blob/main/conf.yaml) foram fixadas as seguintes convenções:
+Conforme  `osmCode_definition` do arquivo [`conf.yaml`](https://github.com/osm-codes/CM/blob/main/conf.yaml#L37) foram fixadas as seguintes convenções:
 ```yaml 
   srid: 102022
   grid_xy_origin: -1745000 170000
