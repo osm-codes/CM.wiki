@@ -32,9 +32,9 @@ A República de Camarões é coberta por duas [zonas UTM padrão](https://en.wik
 
 ```yaml 
   srid: 32632
-  grid_xy_origin: -1745000 170000
+  grid_xy_origin: ? ?
   grid_cell_side: 262144
-  grid_lc: 4 6
+  grid_lc: 4? 6?
   grid_l0_cell: 00 01 02 03 10 11 12 20 21 22 31 32 42 52
   grid_l0_cell_sci_base: b c d e 8 9 a 5 6 7 3 4 2 1
   eez_in_l0_coverage: no
@@ -45,3 +45,4 @@ A República de Camarões é coberta por duas [zonas UTM padrão](https://en.wik
   sci_size_max: 10
 ```
 
+Por reaproveitar a versão 1, apenas o parâmetro `grid_xy_origin`  precisou ser revisado... 
