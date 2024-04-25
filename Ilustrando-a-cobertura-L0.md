@@ -1,4 +1,25 @@
 
 
-## Grade de referencia
+## Grade versão 1
+
+Conforme  `osmCode_definition` do arquivo [`conf.yaml`](https://github.com/osm-codes/CM/blob/main/conf.yaml) foram fixadas as seguintes convenções:
+```yaml 
+  srid: 102022
+  grid_xy_origin: -1745000 170000
+  grid_cell_side: 262144
+  grid_lc: 4 6
+  grid_l0_cell: 00 01 02 03 10 11 12 20 21 22 31 32 42 52
+  grid_l0_cell_sci_base: b c d e 8 9 a 5 6 7 3 4 2 1
+  eez_in_l0_coverage: no
+  territorial_sea_in_l0_coverage: no
+  sci_base: 16h
+  sci_sep: +
+  sci_size_min: 1
+  sci_size_max: 10
+```
+
+A projeção identificada por `srid=102022` corresponde à [Albers Africa](https://epsg.io/102022) (com elipsoide WGS84). Nesta projeção o ponto  `grid_xy_origin` corresponde à origem do sistema métrico convensionado para Camarões. É onde vai ser encaixado o canto inferior direito da célula *L0* inferior direita.    
+
 ![image](https://github.com/osm-codes/CM/assets/1651447/c37afd69-9de9-486c-84a8-e67b1aca9724)
+
+As células *L0* podem ser identificadas pelas coordendas *ij*, com *i* representando a linha (de baixo para cima) e *j* a coluna (da esquerda para a direita). Por exemplo a célula com *ij*=21 corresponde à linha 2 e coluna 1. 
