@@ -26,8 +26,22 @@ As células *L0* podem ser identificadas pelas coordendas *ij*, com *i* represen
 
 
 ## Grade versão 2
-Tal como na Colômbia, não existe um padrão nacional de igual-área, principalmente porque padrão UTM já adotado para outras finalidades, mesmo não sendo igual-área, tem baixa distorção de área na região equatorial (onde se localizam Camarões e Colômbia). Camarões ocupa dois gomos UTM-padrão, o https://epsg.io/32632 , com mais de 90% do território sob ele, e mais outro.
+Tal como na Colômbia, não existe um padrão nacional de igual-área, principalmente porque padrão UTM já adotado para outras finalidades, mesmo não sendo igual-área, tem baixa distorção de área na região equatorial (onde se localizam Camarões e Colômbia). 
 
-...
+A República de Camarões é coberta por duas [zonas UTM padrão](https://en.wikipedia.org/wiki/Universal_Transverse_Mercator_coordinate_system#UTM_zone), a zona 32, sobre mais de 90% do território; e a zona 33.  O identificador da zona 32 é [epsg:32632](https://epsg.io/32632). Disso resultou a seguinte proposta inicial, inspirada na versão 1:
 
+```yaml 
+  srid: 32632
+  grid_xy_origin: -1745000 170000
+  grid_cell_side: 262144
+  grid_lc: 4 6
+  grid_l0_cell: 00 01 02 03 10 11 12 20 21 22 31 32 42 52
+  grid_l0_cell_sci_base: b c d e 8 9 a 5 6 7 3 4 2 1
+  eez_in_l0_coverage: no
+  territorial_sea_in_l0_coverage: no
+  sci_base: 16h
+  sci_sep: +
+  sci_size_min: 1
+  sci_size_max: 10
+```
 
