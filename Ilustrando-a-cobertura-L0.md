@@ -22,4 +22,12 @@ A projeção identificada por `srid=102022` corresponde à [Albers Africa](https
 
 ![image](https://github.com/osm-codes/CM/assets/1651447/c37afd69-9de9-486c-84a8-e67b1aca9724)
 
-As células *L0* podem ser identificadas pelas coordendas *ij*, com *i* representando a linha (de baixo para cima) e *j* a coluna (da esquerda para a direita). Por exemplo a célula com *ij*=21 corresponde à linha 2 e coluna 1. 
+As células *L0* podem ser identificadas pelas coordendas *ij*, com *i* representando a linha (de baixo para cima) e *j* a coluna (da esquerda para a direita). Por exemplo a célula com *ij*=21 corresponde à linha 2 e coluna 1. O tamanho do lado dessas células *L0* é `grid_cell_side=262144` (em metros). O conjunto de células eleitas como "cobertura *L0* de Camarões" é dado por `grid_l0_cell` (achuradas na ilustração). Por fim, o batismo base16 dessas células de cobertura é indicado por `grid_l0_cell_sci_base`, que corresponde ao primeiro dígito dos geocódigos científicos de Camarões.
+
+
+## Grade versão 2
+Tal como na Colômbia, não existe um padrão nacional de igual-área, principalmente porque padrão UTM já adotado para outras finalidades, mesmo não sendo igual-área, tem baixa distorção de área na região equatorial (onde se localizam Camarões e Colômbia). Camarões ocupa dois gomos UTM-padrão, o https://epsg.io/32632 , com mais de 90% do território sob ele, e mais outro.
+
+...
+
+
