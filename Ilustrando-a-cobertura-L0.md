@@ -45,4 +45,12 @@ A República de Camarões é coberta por duas [zonas UTM padrão](https://en.wik
   sci_size_max: 10
 ```
 
-Por reaproveitar a versão 1, apenas o parâmetro `grid_xy_origin`  precisou ser revisado... 
+Reaproveitando a versão 1, apenas o parâmetro `grid_xy_origin`  precisa ser revisado. Podemos traduzir as coordenadas do ponto origem para a nova projeção: 
+
+```sql
+SELECT round(st_x(g)) x, round(st_y(g)) y
+FROM (
+  SELECT ST_Transform(  ST_SetSRID(ST_MakePoint(-1745000, 170000), 102022),  32632)
+) t(g); -- 408593 | 164150
+```
+O resultado tolera ajuste de uma centena de metros, de modo que podemos ainda arredondar para `grid_xy_origin: 408600 164150`. Daí em diante, mantendo o mesmo tamanho de célula, `grid_cell_side: 262144`, reobtemos a mesma grade.
