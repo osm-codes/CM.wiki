@@ -55,4 +55,7 @@ Disso resultou a seguinte proposta inicial, inspirada na versão 1:
   sci_size_min: 1
   sci_size_max: 10
 ```
+Resultado da aplicação direta e depois seleção mais adequada da cobertura, corrigindo `grid_l0_cell`:
+
+![image](https://github.com/osm-codes/CM/assets/1651447/5801f6cc-8983-421b-a8c2-1d8736a1f81d)
 
